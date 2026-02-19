@@ -1,0 +1,149 @@
+================================================================================
+LEGAL TEMPLATE INVENTORY - QUICK REFERENCE GUIDE
+================================================================================
+Generated: February 4, 2026
+Audit Scope: Complete inventory of all legal templates across 3 companies
+Total Files: 52 templates
+
+================================================================================
+KEY STATISTICS
+================================================================================
+
+TOTAL TEMPLATES BY COMPANY:
+  BOLIVIAN FOODS:   30 templates (58%)
+  LOS TAJIBOS:      16 templates (31%)
+  COMVERSA:          6 templates (11%)
+
+EDITABILITY BY COMPANY:
+  COMVERSA:       100% editable (6/6 DOCX)               [READY FOR AUTOMATION]
+  LOS TAJIBOS:    94% editable (15/16 DOCX/DOC)          [READY WITH MINOR FIXES]
+  BOLIVIAN FOODS: 37% editable (11/30 DOCX/DOC)          [LIMITED USE]
+
+FILE FORMATS:
+  .DOCX (Modern Word):  29 files (56%)  - BEST FOR AUTOMATION
+  .PDF (Reference):     20 files (38%)  - NO AUTOMATION
+  .DOC (Legacy Word):    3 files (6%)   - NEEDS CONVERSION
+
+================================================================================
+TOP AUTOMATION-READY TEMPLATES (Phase 1)
+================================================================================
+
+1. COMVERSA - Minuta Compraventa GT.docx
+   Status: PRODUCTION READY
+   Type: Notarial Property Transfer Document
+   Variables: Party names, property location, price, payment terms, dates
+   Automation Level: HIGH
+
+2. COMVERSA - Contrato de Arrendamiento GT.docx
+   Status: PRODUCTION READY
+   Type: Real Estate Lease Agreement
+   Variables: Tenant/landlord details, rent, deposit, term, renewal
+   Automation Level: HIGH
+
+3. COMVERSA - Contrato de servicios de mano de obra.docx
+   Status: PRODUCTION READY
+   Type: Labor Services Contract
+   Variables: Service provider, scope, unit prices, timeline, payment
+   Automation Level: HIGH
+
+4. LOS TAJIBOS - Contrato de Cuenta Corriente.docx
+   Status: READY (needs review)
+   Type: Credit Account Agreement
+   Variables: Customer name, credit limit, payment terms, interest rates
+   Automation Level: MEDIUM-HIGH
+
+5. LOS TAJIBOS - Contrato de Alquiler.docx
+   Status: READY (needs review)
+   Type: Lease Agreement
+   Variables: Tenant, address, rent, deposit, duration, maintenance
+   Automation Level: MEDIUM-HIGH
+
+================================================================================
+CRITICAL GAPS (DO NOT EXIST)
+================================================================================
+
+ESSENTIAL DOCUMENTS MISSING:
+  ✗ Poderes Notariales (Powers of Attorney) - 3 types needed
+  ✗ Actas Corporativas (Corporate Minutes) - 4 types needed
+  ✗ Cartas Legales (Legal Letters) - 4 types needed
+  ✗ Acuerdos de Confidencialidad (NDAs) - CRITICAL
+  ✗ Garantías y Prendas (Guarantees/Pledges)
+  ✗ Pagarés (Promissory Notes)
+
+These should be developed immediately if automation system requires them.
+
+================================================================================
+DOCUMENT LOCATIONS
+================================================================================
+
+All templates are stored in:
+  /sessions/sleepy-admiring-faraday/mnt/1. PLATAFORMA LEGAL/1. Templates de cada tipo de contrato/
+
+Inventory files created:
+  1. template_inventory.md (COMPREHENSIVE AUDIT - READ THIS FIRST)
+  2. template_inventory.csv (DATABASE IMPORT FORMAT)
+  3. QUICK_REFERENCE.txt (THIS FILE)
+
+================================================================================
+AUTOMATION READINESS SUMMARY
+================================================================================
+
+PHASE 1 (Immediate - Week 1-2):
+  Status: READY TO IMPLEMENT
+  Templates: 3 COMVERSA core contracts
+  Estimated Effort: LOW
+  Tools Needed: Python-docx, Mail-merge, Variable substitution
+
+PHASE 2 (Short-term - Week 3-4):
+  Status: READY WITH REVIEW
+  Templates: 5-7 LOS TAJIBOS contracts
+  Estimated Effort: MEDIUM
+  Tools Needed: Variable audit, standardization
+
+PHASE 3 (Medium-term - Week 5-6):
+  Status: NEEDS ASSESSMENT
+  Templates: 11 BOLIVIAN FOODS editable contracts
+  Estimated Effort: MEDIUM-HIGH
+  Tools Needed: Template audit, variable mapping
+
+PHASE 4 (Ongoing):
+  Status: NEW DEVELOPMENT
+  Templates: 12+ missing critical documents
+  Estimated Effort: HIGH
+  Tools Needed: Template creation, legal review, approval
+
+================================================================================
+QUICK LOOKUP TABLES
+================================================================================
+
+BY CONTRACT TYPE (Most Common):
+
+Service Contracts:
+  • COMVERSA: Contrato de servicios de mano de obra (construction labor)
+  • LOS TAJIBOS: CONTRATO DE PRESTACION DE SERVICIOS COMERCIALES
+  • BOLIVIAN FOODS: 8x OPS contracts + 2x IT contracts
+
+Lease/Rental Contracts:
+  • COMVERSA: Modelo Contrato de Arrendamiento GT
+  • LOS TAJIBOS: Contrato de alquiler
+  • BOLIVIAN FOODS: 5x specific location contracts
+
+Property Transfer Contracts:
+  • COMVERSA: Minuta Compraventa GT + Contrato Compraventa Inmuebles
+  • LOS TAJIBOS: NONE
+  • BOLIVIAN FOODS: NONE
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. READ: template_inventory.md (full audit report)
+2. REVIEW: Variable extraction sections for key templates
+3. CONSULT: Legal team for COMVERSA templates validation
+4. PLAN: Development of missing critical templates
+5. IMPLEMENT: Template database and automation engine
+
+For questions, refer to the full inventory markdown file at:
+  /sessions/sleepy-admiring-faraday/mnt/1. PLATAFORMA LEGAL/template_inventory.md
+
+================================================================================
