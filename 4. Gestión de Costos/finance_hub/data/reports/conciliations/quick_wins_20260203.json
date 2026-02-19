@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-02-03T16:41:17.797532",
+  "total_conciliations": 5,
+  "results": [
+    {
+      "conciliation_id": "BF-C03",
+      "status": "warning",
+      "message": "Archivo cargado pero columnas de costo/venta requieren mapeo manual",
+      "records_processed": 421,
+      "records_matched": 0,
+      "records_flagged": 0,
+      "match_rate_pct": 0.0,
+      "alerts": [],
+      "summary": {
+        "available_columns": [
+          "marca",
+          "grupo",
+          "item",
+          "2024-01-01 00:00:00",
+          "2024-02-01 00:00:00",
+          "2024-03-01 00:00:00",
+          "2024-04-01 00:00:00",
+          "2024-05-01 00:00:00",
+          "2024-06-01 00:00:00",
+          "2024-07-01 00:00:00",
+          "2024-08-01 00:00:00",
+          "2024-09-01 00:00:00",
+          "2024-10-01 00:00:00",
+          "2024-11-01 00:00:00",
+          "2024-12-01 00:00:00",
+          "2025-01-01 00:00:00",
+          "2025-02-01 00:00:00",
+          "2025-03-01 00:00:00",
+          "2025-04-01 00:00:00",
+          "2025-05-01 00:00:00"
+        ],
+        "potential_cost_cols": [],
+        "potential_sales_cols": [],
+        "action_required": "Definir mapeo de columnas en configuración"
+      },
+      "execution_time_seconds": 0.14,
+      "timestamp": "2026-02-03T16:41:16.756348"
+    },
+    {
+      "conciliation_id": "BF-C04",
+      "status": "success",
+      "message": "Primera ejecución - estableciendo línea base histórica",
+      "records_processed": 1983,
+      "records_matched": 1983,
+      "records_flagged": 0,
+      "match_rate_pct": 100.0,
+      "alerts": [],
+      "summary": {
+        "total_merma_actual": -148420.98820000002,
+        "items_analyzed": 103,
+        "top_merma_items": [
+          {
+            "item": "C26007        ",
+            "merma_actual": -0.1244
+          },
+          {
+            "item": "D08005        ",
+            "merma_actual": -0.6516
+          },
+          {
+            "item": "C17006        ",
+            "merma_actual": -0.6732
+          },
+          {
+            "item": "B07002        ",
+            "merma_actual": -1.5316
+          },
+          {
+            "item": "D29041        ",
+            "merma_actual": -1.6078999999999999
+          },
+          {
+            "item": "D29015        ",
+            "merma_actual": -1.7929
+          },
+          {
+            "item": "C27013        ",
+            "merma_actual": -1.8531
+          },
+          {
+            "item": "D19012        ",
+            "merma_actual": -2.0753
+          },
+          {
+            "item": "C30003        ",
+            "merma_actual": -2.2757
+          },
+          {
+            "item": "D19019        ",
+            "merma_actual": -2.3787
+          }
+        ],
+        "baseline_established": true,
+        "note": "Guardar total_merma_actual como baseline para próximo mes"
+      },
+      "execution_time_seconds": 0.509,
+      "timestamp": "2026-02-03T16:41:17.265134"
+    },
+    {
+      "conciliation_id": "BF-C05",
+      "status": "success",
+      "message": "Análisis de refrigerios completado - 1610 registros",
+      "records_processed": 1610,
+      "records_matched": 1610,
+      "records_flagged": 0,
+      "match_rate_pct": 100.0,
+      "alerts": [],
+      "summary": {
+        "total_refrigerios_actual": -253591.0771,
+        "locations_analyzed": 1,
+        "refrigerios_by_location": [
+          {
+            "ubicacion": "TOTAL",
+            "refrigerio_actual": -253591.0771
+          }
+        ],
+        "variance_threshold_pct": 20.0,
+        "sheet_source": "REFRIGERIO",
+        "note": "Primera ejecución - establecer baseline para comparación futura"
+      },
+      "execution_time_seconds": 0.427,
+      "timestamp": "2026-02-03T16:41:17.692588"
+    },
+    {
+      "conciliation_id": "BF-C07",
+      "status": "warning",
+      "message": "Columna de saldo no identificada",
+      "records_processed": 0,
+      "records_matched": 0,
+      "records_flagged": 0,
+      "match_rate_pct": 0.0,
+      "alerts": [],
+      "summary": {
+        "available_columns": [
+          "LPZ - Burger King Obrajes               |5043.00|31/10/2025 12:00:00 a.m.|12|JUGUETES|H12074        |200.00000|0.00000|200.00000|PZ  |0|1282.638|1282.638|JUGUETES|JUGUETE PITUFO 2025  "
+        ]
+      },
+      "execution_time_seconds": 0.002,
+      "timestamp": "2026-02-03T16:41:17.694984"
+    },
+    {
+      "conciliation_id": "LT-C06",
+      "status": "warning",
+      "message": "Columnas de identificación no encontradas para cruce automático",
+      "records_processed": 183,
+      "records_matched": 0,
+      "records_flagged": 0,
+      "match_rate_pct": 0.0,
+      "alerts": [],
+      "summary": {
+        "anuladas_rows": 90,
+        "conciliacion_rows": 93,
+        "anuladas_columns": [
+          "importe base para credito fiscal + exportaciones y operaciones exentas",
+          "unnamed: 1",
+          "unnamed: 2",
+          "unnamed: 3",
+          "unnamed: 4",
+          "unnamed: 5",
+          "unnamed: 6",
+          "unnamed: 7"
+        ],
+        "conciliacion_columns": [
+          "importe base para credito fiscal + exportaciones y operaciones exentas",
+          "unnamed: 1",
+          "unnamed: 2",
+          "unnamed: 3",
+          "unnamed: 4",
+          "unnamed: 5",
+          "unnamed: 6",
+          "unnamed: 7",
+          "unnamed: 8",
+          "unnamed: 9"
+        ],
+        "anuladas_id_col_found": null,
+        "conciliacion_id_col_found": null
+      },
+      "execution_time_seconds": 0.102,
+      "timestamp": "2026-02-03T16:41:17.797467"
+    }
+  ]
+}

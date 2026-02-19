@@ -6,3 +6,6 @@ venv/
 .env
 .env.local
 node_modules/
+# Large data / exports (over GitHub 100MB limit)
+*.mht
+**/data/raw/

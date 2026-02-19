@@ -1,0 +1,60 @@
+Hola Daniel, te detalle como hago acá lo de las facturas turísticas. Lo primero es que
+trabajo de mes a mes vencidos, es decir, los primeros días de sobrero me escagó la
+información del mes completo de enero. Entonces acá en el HSL está la plantilla con las
+columnas que necesitamos, que no de de negría, de sonalidad, de chendres, de sonalidad.
+Pues lo primero que hago es que me voy a operar y descargo el formulario P118, ese
+formulario lo descargo al mes completo en XML, pero me lo llevo a Excel, lo salvo a
+lo abro con Excel y de ahí selecciono las columnas que me sirve, que es la A de
+Parchus, la F, Rums, la Genite, la J, Rival, la I, que es N, O, Rums, después está la N,
+que es N, la O, que es la P, que son, ve adultos y adultos y son niños, luego lo demás lo borro
+porque no me sirven. Entonces solamente en lo que te nombré lo copio a la Chiu de las plantillas
+del mes de enero en este caso. Entonces ahí me ahora no la pestaña, lo copio porque esto me
+va a servir para empezar a trabajar. Entonces una vez lo tengo acá pegado, lo que tengo que hacer es
+que en la columna de N, O, O, Rums, filtro y las que tengan solamente el número 1, porque
+las que están en cero son reservas canceladas o son niños que no tienen las habitaciones a su nombre,
+donde están a nombre del papá o el tutorial. Entonces solamente lo que está en con uno me sirve,
+entonces ya una vez tengo los nombres de los jueves, lo que me sirve acá es que copio
+todos los nombres a la plantilla que tengo en enero, luego también copio lo que es en Rums,
+que es el número de la habitación donde se quedaron esos jueves, en la plantilla, eso solamente
+para trabajar y también copio lo que es la fecha de llegada, que es a rival y la fecha de
+Pancho, lo que se encuentra. Entonces eso en la plantilla lo pongo en la fecha de greso,
+te dice fecha de salir, no, para empezar a trabajar. Entonces luego de esto, como ya tengo
+la información preliminar, me voy nuevamente a operar y esta vez descargo el formulario de 110,
+que es del folio, que acá se me descargó nuevamente igual del mes completo, de enero, de
+el 31 en el XML y lo llevo a Excel, no, no abren Excel, y acá igual selecciono las columnas
+solamente las que vaya a usar, que en este caso es la CD, la E que es importante que es el
+número de la factura, después está la G, que es el número de la habitación, la H, que es el
+nombre del USB, después está la cantidad, dice débito, crédito y el tipo de transacción que se
+hizo, el tipo de factura que se le dio, todo eso igual nuevamente, solo lo que voy a utilizar,
+lo copio a la archivo de la plantilla, lo demás, lo borro, entonces nuevamente me voy al archivo
+de la plantilla en el mes de enero, y ahí lo que voy haciendo es que por ejemplo el número de
+la factura no me sirve si está 0,1,1, tiene que estar el número limpio, entonces ahí utilizó
+una fórmula para que me den el número de la factura, para que con ese número se busque en el
+libro de ventas, que se descarga de impuesto nacional, para que me den la información de esa factura,
+lo mismo hago con el Chrome, porque mayormente en este reporte de 110 me viene con un 0 por
+delante, el número de room, y cuando utilizaba la fórmula para comparar el número de room y el
+nombre no lo he encontrado por ese 0, entonces igual lo que hago es que lo dejo el limpio, por ejemplo
+614, 125, ya no 0, 125, entonces lo mismo que el número de la factura, utilizó una pérdida fórmula
+y acá importante igual que se te da cuenta en el reporte de 110, el nombre del buespe viene como que
+el apellido o los apellidos coma espacio su nombre o nombre, pero si nos vamos al p 112, no se
+por qué esta reporte lo vota el nombre del buespe con atrisco y sin espacio con coma y aparte al
+final y se señora, señorita, entonces una vez ya tengo estos dos archivos, me voy a trabajar en
+la plantilla de más enero el nombre del buespe, entonces lo que hago es que igual lo utilizó fórmulas para
+limpiar el nombre que quede sin esterisco, que quede con espacio, que quede sin ese señora, señorita, para que
+cuando usaba la fórmula, si hayas a coincidencia no si lo encuentran nombre del buespe en el reporte de 110, entonces eso
+prácticamente también en el desiento bien me está volviendo, que filtraba solamente las
+facturas que me servían, es decir las de hospedaje, porque a ese reporte carga todo tipo de
+facturas ya sean del restaurante, debe alcohólica de alimentos y eso no me sirve, entonces cómo hablamos
+el arreo, solamente descargo de las que están con depósito transfer, la de pacas, la manual visa
+en americanes presto, eso es lo que está del hospedaje, entonces eso una vez ya tenía eso filtrado
+utilizado una fórmula que me traía el número de las facturas, entonces en la plantilla hasta
+este punto ya tenía fecha de ingreso, fecha de salida, el número de las facturas, y bueno que
+lo vinculaba ya con el libro de ventas, de enero en este caso me traía el número de autorización y el
+nit del beneficiario de esa factura, y bueno hasta este punto solamente tenía eso, pero me faltaba
+lo que era el número del DNI y la nacionalidad, que eso como, bueno comentaron, ahí se obtiene
+del reporte policial, pero yo nunca luce ese reporte policial porque como solamente se puede
+traer los diarios, no me sería de nada igual está le dando 30 reportes por el presidente, entonces
+lo que hacía era que buscaba con el número de habitación y la fecha de salida, buscaba a tal
+persona, por ejemplo brunaran, buscaba, entraba superfil y en superfil, lo que tenía lo que era el
+número del DNI, pasaporte o la nacionalidad, entonces era la buscada uno por uno de esta información para
+completar la plantilla, no que tenemos el número de habitación.

@@ -1,0 +1,6 @@
+# Development dependencies (includes production)
+-r requirements.txt
+
+# Dev-only dependencies
+pytest>=8.0.0
+httpx>=0.26.0

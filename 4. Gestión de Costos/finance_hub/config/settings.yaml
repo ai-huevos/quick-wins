@@ -1,0 +1,16 @@
+# Finance Automation Hub - Configuration
+
+business_rules:
+  merma_threshold: 0.20  # Raise alert if merma variance > 20%
+  cost_ratio_limit: 0.40 # Raise alert if cost/sales > 40%
+
+paths:
+  # Relative to project root (handled in code)
+  input_data: "data/raw"
+  output_reports: "data/reports"
+
+sap_b1:
+  # Base URL for Service Layer
+  base_url: "https://<SERVER_IP>:50000/b1s/v1"
+  company_db: "SBO_DB_NAME"
+  # Credentials should be loaded from env vars, not here
